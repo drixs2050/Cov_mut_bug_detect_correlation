@@ -6,6 +6,10 @@ title: >-
 version: 1.0.0
 license: MIT
 repository-code: "https://github.com/drixs2050/Cov_mut_bug_detect_correlation"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21429528
+    description: "Zenodo archive (all versions)"
 authors:
   - family-names: Zhao
     given-names: Junda

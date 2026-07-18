@@ -69,7 +69,7 @@ Everything else uses paths relative to the repository root, so always start Jupy
 
 ## Citation
 
-Publication metadata (DOI, volume, article number) will be added once ACM assigns it. Until then, please cite:
+This package is permanently archived on Zenodo: [10.5281/zenodo.21429528](https://doi.org/10.5281/zenodo.21429528) (all versions). The paper's ACM metadata (DOI, volume, article number) will be added once assigned. Until then, please cite:
 
 ```bibtex
 @article{zhao2026covmut,
