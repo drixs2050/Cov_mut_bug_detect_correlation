@@ -1,5 +1,7 @@
 # Do Coverage and Mutation Scores of LLM-Generated Test Suites Correlate With Their Effectiveness?
 
+[![DOI](https://zenodo.org/badge/1304904995.svg)](https://zenodo.org/badge/latestdoi/1304904995)
+
 Replication package for the paper:
 
 > Junda Zhao, Shurui Zhou, and Eldan Cohen. **Do Coverage and Mutation Scores of LLM-Generated Test Suites Correlate With Their Effectiveness? (Replicability Study).** Accepted at ISSTA 2026, to appear in *Proceedings of the ACM on Software Engineering*.
