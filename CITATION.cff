@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the paper below."
+title: >-
+  Replication Package for "Do Coverage and Mutation Scores of LLM-Generated
+  Test Suites Correlate With Their Effectiveness? (Replicability Study)"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/drixs2050/Cov_mut_bug_detect_correlation"
+authors:
+  - family-names: Zhao
+    given-names: Junda
+    orcid: "https://orcid.org/0000-0003-4978-4128"
+    affiliation: University of Toronto
+  - family-names: Zhou
+    given-names: Shurui
+    orcid: "https://orcid.org/0000-0002-6346-6073"
+    affiliation: University of Toronto
+  - family-names: Cohen
+    given-names: Eldan
+    orcid: "https://orcid.org/0000-0001-5767-6683"
+    affiliation: University of Toronto
+# TODO: once ACM assigns this paper's publication metadata (DOI, volume,
+# article number), add doi/volume/issue fields to the preferred-citation below.
+preferred-citation:
+  type: article
+  title: >-
+    Do Coverage and Mutation Scores of LLM-Generated Test Suites Correlate
+    With Their Effectiveness? (Replicability Study)
+  authors:
+    - family-names: Zhao
+      given-names: Junda
+      orcid: "https://orcid.org/0000-0003-4978-4128"
+    - family-names: Zhou
+      given-names: Shurui
+      orcid: "https://orcid.org/0000-0002-6346-6073"
+    - family-names: Cohen
+      given-names: Eldan
+      orcid: "https://orcid.org/0000-0001-5767-6683"
+  journal: Proceedings of the ACM on Software Engineering
+  year: 2026

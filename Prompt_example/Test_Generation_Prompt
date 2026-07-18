@@ -1,0 +1,35 @@
+You are a professional who writes Java test methods. Please help me write some unit tests in java language, details are listed below: 
+
+```
+// The following code is the method that you are going to test.
+public String generateToolTipFragment(String toolTipText) {
+        return " title=\"" + ImageMapUtilities.htmlEscape(toolTipText) 
+            + "\" alt=\"\"";
+    }
+
+// The full method signature is:
+org.jfree.chart.imagemap#StandardToolTipTagFragmentGenerator#generateToolTipFragment(java.lang#String)
+
+// The method name is:
+generateToolTipFragment
+
+// The parameter of the method:
+toolTipText
+
+// The parameters come from:
+java.lang.String
+
+// The return type of the method:
+String
+
+// The method belongs to the class:
+org.jfree.chart.imagemap.StandardToolTipTagFragmentGenerator
+
+// Constructor:
+public StandardToolTipTagFragmentGenerator();
+
+// Other methods
+public StandardToolTipTagFragmentGenerator();
+
+```
+Please write some unit tests in Java 11 and Junit 4 with maximizing both branch and line coverage. Please ensure that the output format is Markdown, and no explanations needed.

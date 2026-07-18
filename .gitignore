@@ -1,0 +1,35 @@
+# Paper source (not part of the public artifact)
+*.tex
+
+# Leftover files from a sibling project (sequence-score analysis is not part of this paper)
+organize_seq_score_calc_json.ipynb
+seq_score_calc.py
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Built at runtime by data/configuration.py
+data/build/*.so
+
+# Created by checkout_all.sh (Defects4J checkouts, very large)
+d4j_proj_base/
+
+# Intermediate/temporary outputs
+data/tmp/
+data/outputs/
+
+# CodeCover: keep the used trees (codecover-batch-1.0/, codecover-site/);
+# exclude the original download archives and duplicate extractions
+utils/codecover/*.zip
+utils/codecover/*.tar.bz2
+utils/codecover/extracted/
+utils/codecover/site1012/
+utils/codecover/eclipse-site1012/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

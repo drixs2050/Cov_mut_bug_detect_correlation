@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# BASE resolves to the repository root (this script lives at utils/bin/pit).
+BASE="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+UTIL="$BASE/utils"
+PIT_VER="${PIT_VER:-1.21.1}"
+PIT_DIR="$UTIL/pitest-$PIT_VER"
+# Set D4J_HOME to your Defects4J installation if it is not checked out at $BASE/defects4j.
+D4J_HOME="${D4J_HOME:-$BASE/defects4j}"
+
+# PIT tool jars only + one JUnit 4 jar (the same one we'll use to run tests)
+TOOL_CP="$PIT_DIR/pitest-$PIT_VER.jar:$PIT_DIR/pitest-command-line-$PIT_VER.jar:$PIT_DIR/pitest-entry-$PIT_VER.jar:$D4J_HOME/framework/projects/lib/junit-4.12-hamcrest-1.3.jar"
+
+exec java -cp "$TOOL_CP" org.pitest.mutationtest.commandline.MutationCoverageReport "$@"

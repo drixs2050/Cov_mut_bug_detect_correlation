@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage>
+<block classname='com.example.calc.CalculatorTest' method='&lt;init&gt;()V' number='1'><tests>
+<test name='com.example.calc.CalculatorTest.adds(com.example.calc.CalculatorTest)'/>
+<test name='com.example.calc.CalculatorTest.divides(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+<block classname='com.example.calc.CalculatorTest' method='adds()V' number='0'><tests>
+<test name='com.example.calc.CalculatorTest.adds(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+<block classname='com.example.calc.CalculatorTest' method='&lt;init&gt;()V' number='0'><tests>
+<test name='com.example.calc.CalculatorTest.adds(com.example.calc.CalculatorTest)'/>
+<test name='com.example.calc.CalculatorTest.divides(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+<block classname='com.example.calc.CalculatorTest' method='adds()V' number='1'><tests>
+<test name='com.example.calc.CalculatorTest.adds(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+<block classname='com.example.calc.CalculatorTest' method='adds()V' number='2'><tests>
+<test name='com.example.calc.CalculatorTest.adds(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+<block classname='com.example.calc.CalculatorTest' method='adds()V' number='3'><tests>
+<test name='com.example.calc.CalculatorTest.adds(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+<block classname='com.example.calc.Calculator' method='&lt;init&gt;()V' number='0'><tests>
+<test name='com.example.calc.CalculatorTest.adds(com.example.calc.CalculatorTest)'/>
+<test name='com.example.calc.CalculatorTest.divides(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+<block classname='com.example.calc.Calculator' method='&lt;init&gt;()V' number='1'><tests>
+<test name='com.example.calc.CalculatorTest.adds(com.example.calc.CalculatorTest)'/>
+<test name='com.example.calc.CalculatorTest.divides(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+<block classname='com.example.calc.Calculator' method='add(II)I' number='0'><tests>
+<test name='com.example.calc.CalculatorTest.adds(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+<block classname='com.example.calc.CalculatorTest' method='divides()V' number='2'><tests>
+<test name='com.example.calc.CalculatorTest.divides(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+<block classname='com.example.calc.CalculatorTest' method='divides()V' number='3'><tests>
+<test name='com.example.calc.CalculatorTest.divides(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+<block classname='com.example.calc.CalculatorTest' method='divides()V' number='0'><tests>
+<test name='com.example.calc.CalculatorTest.divides(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+<block classname='com.example.calc.CalculatorTest' method='divides()V' number='1'><tests>
+<test name='com.example.calc.CalculatorTest.divides(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+<block classname='com.example.calc.Calculator' method='div(II)I' number='0'><tests>
+<test name='com.example.calc.CalculatorTest.divides(com.example.calc.CalculatorTest)'/>
+</tests>
+</block>
+</coverage>
