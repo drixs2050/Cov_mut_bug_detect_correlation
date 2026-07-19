@@ -4,7 +4,7 @@
 
 Replication package for the paper:
 
-> Junda Zhao, Shurui Zhou, and Eldan Cohen. **Do Coverage and Mutation Scores of LLM-Generated Test Suites Correlate With Their Effectiveness? (Replicability Study).** Accepted at ISSTA 2026, to appear in *Proceedings of the ACM on Software Engineering*.
+> Junda Zhao, Shurui Zhou, and Eldan Cohen. **Do Coverage and Mutation Scores of LLM-Generated Test Suites Correlate with Their Effectiveness? (Replicability Study).** *Proceedings of the ACM on Software Engineering* 3, ISSTA, Article ISSTA002 (2026). DOI: [10.1145/3832093](https://doi.org/10.1145/3832093)
 
 The paper is a large-scale conceptual replication of Inozemtseva et al. (ICSE 2014) and Papadakis et al. for **LLM-generated** test suites: do coverage and mutation scores still predict real-bug detection, and is test-suite size still the dominant confounder? The study covers 11 LLMs (13 model settings), 318 buggy focal methods across all 17 Defects4J projects, and 8,268 generated test suites (over 100,000 test cases), with tests generated from both the fixed (regression-style) and the buggy version of each focal method.
 
@@ -69,15 +69,19 @@ Everything else uses paths relative to the repository root, so always start Jupy
 
 ## Citation
 
-This package is permanently archived on Zenodo: [10.5281/zenodo.21429528](https://doi.org/10.5281/zenodo.21429528) (all versions). The paper's ACM metadata (DOI, volume, article number) will be added once assigned. Until then, please cite:
+This package is permanently archived on Zenodo: [10.5281/zenodo.21429528](https://doi.org/10.5281/zenodo.21429528) (all versions). To cite the paper:
 
 ```bibtex
 @article{zhao2026covmut,
-  author  = {Zhao, Junda and Zhou, Shurui and Cohen, Eldan},
-  title   = {Do Coverage and Mutation Scores of {LLM}-Generated Test Suites Correlate With Their Effectiveness? (Replicability Study)},
-  journal = {Proceedings of the ACM on Software Engineering},
-  year    = {2026},
-  note    = {To appear (ISSTA 2026)}
+  author    = {Zhao, Junda and Zhou, Shurui and Cohen, Eldan},
+  title     = {Do Coverage and Mutation Scores of {LLM}-Generated Test Suites Correlate with Their Effectiveness? (Replicability Study)},
+  journal   = {Proceedings of the ACM on Software Engineering},
+  volume    = {3},
+  number    = {ISSTA},
+  articleno = {ISSTA002},
+  year      = {2026},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3832093}
 }
 ```
 
