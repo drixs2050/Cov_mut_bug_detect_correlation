@@ -16,8 +16,10 @@ The prompt-construction and evaluation harness is adapted from the LLM4UT artifa
 
 All processed per-focal-method statistics are included, so the paper's analyses can be reproduced directly:
 
-- `data/rq1/fixed_log_per_item/` and `data/rq1/buggy_log_per_item/` — one CSV per LLM (all generated tests), one row per focal method, with compilation counts, bug-detection outcomes, coverage (line/branch/MC-DC), and mutation results (33 columns).
+- `data/rq1/fixed_log_per_item/` and `data/rq1/buggy_log_per_item/` — one CSV per LLM (all generated tests), one row per focal method, with compilation counts, bug-detection outcomes, coverage (statement/branch/MC-DC), and mutation results (33 columns).
 - `data/rq1/{fixed,buggy}_log_per_item_{3,5,10}_test/` — the size-controlled variants (3/5/10 tests per suite).
+
+Note: in the per-item CSV logs, the `Line covered` / `Line missed` / `Line coverage (%)` columns record CodeCover **statement** coverage — the metric the paper calls *statement coverage*. Likewise, `Covered Mutation Score (%)` is the paper's *normalized* mutation score (killed mutants ÷ mutants covered by the suite).
 
 Run [analyze_sampled_fixed.ipynb](analyze_sampled_fixed.ipynb) (tests generated from bug-free code) and [analyze_sampled_buggy.ipynb](analyze_sampled_buggy.ipynb) (tests generated from buggy code) with the Jupyter working directory set to this repository's root. Both notebooks run purely on the CSVs — no Defects4J, no API keys. Cells must be executed top to bottom (later cells reuse variable names). Configuration variables:
 

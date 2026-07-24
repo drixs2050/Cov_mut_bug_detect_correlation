@@ -1,5 +1,6 @@
 # Paper source (not part of the public artifact)
 *.tex
+*.bib
 
 # Leftover files from a sibling project (sequence-score analysis is not part of this paper)
 organize_seq_score_calc_json.ipynb
@@ -33,3 +34,7 @@ utils/codecover/eclipse-site1012/
 Thumbs.db
 .vscode/
 .idea/
+
+# Paper archives (not part of the public artifact)
+*.zip
+*Camera_Ready*.pdf
